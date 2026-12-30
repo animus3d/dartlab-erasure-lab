@@ -1,0 +1,19 @@
+{
+  "calls_sha256": "ab0ef3592eaccf37bb6b4f36e33b7bab2e013110aab8e91bfee1714704d037a9",
+  "cpu_ns": 2022876227,
+  "engine_ns": {
+    "causal.estimate": 1339805,
+    "causal.identify": 325909,
+    "connectivity.graph": 1013757,
+    "push_sum.push_sum": 694628427,
+    "queue_mm1.queue": 3577486,
+    "ramsey.ramsey": 104374,
+    "regret_matching.regret": 248596602
+  },
+  "os": "Linux-6.8.0-79-generic-x86_64-with-glibc2.35",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:12:24) [GCC 11.2.0]",
+  "results_sha256": "1eb3a84d142d348f509386ad081d2dbd4e38e51bbf46dd0cf53d3dd662d7b0c7",
+  "script_sha256": "f44a3d75430bd1a80089e7f4635ee175d624989b81093bda676ebcd4713ba71a",
+  "utc_start": "2026-12-30T15:42:29.268916+00:00",
+  "wall_ns": 2022914881
+}
